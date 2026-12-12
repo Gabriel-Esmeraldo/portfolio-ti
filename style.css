@@ -29,8 +29,16 @@ header > .interface {
 }
 
 header a {
-    color: #ffff;
+    color: #7e7e7e;
     text-decoration: none;
+    display: inline-block;
+    transition: .2s;
+
+}
+
+header a:hover {
+    color: #ffffff;
+    transform: scale(1.05);
 }
  
 header nav ul{
@@ -51,3 +59,11 @@ header .contato button{
     border-radius: 30px;
     cursor: pointer;
 }
+
+header .contato button:hover {
+
+    box-shadow: 0px 0px 8px #048708;
+    transform: scale(1.05 );
+    transition: .2s;
+}
+
