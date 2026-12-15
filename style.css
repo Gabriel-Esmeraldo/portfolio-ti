@@ -26,13 +26,18 @@ h2.titulo span{
     color: #005CE6;
     
 }
+button{
+    transition: .2s;
+}
 
-button:hover {
+button:hover, form .btn-enviar input:hover {
 
     box-shadow: 0px 0px 8px #ffffff;
     transform: scale(1.05 );
-    transition: .2s;
+    
 }
+
+
 
 /* ESTILO CABEÇALHO */
 
@@ -92,7 +97,7 @@ header nav ul li{
 /* ESTILO TOPO DO SITE */
 
 .topo-do-site{
-    padding: 40px, 4%;
+    padding: 40px 4%;
     margin: 60px;
 
 }
@@ -161,7 +166,7 @@ header nav ul li{
 }
 
 
-.especialidades.flex{
+.especialidades .flex{
     gap: 60px;
 }
 
@@ -171,7 +176,7 @@ header nav ul li{
     padding: 40px;
     margin-top: 45px;
     border-radius: 20px;
-    transition: .2s';
+    transition: .2s;
 }
 
 .especialidades-box:hover{
@@ -237,3 +242,107 @@ display: block;
 
 }
 
+/* ESTILO PORTFOLIO */
+
+.portfolio{
+    padding: 80px 4%;
+    box-shadow: 0 0 40px 10px #ffffff2d;
+}
+
+.img-port{
+    width: 360px;
+    height: 460px;
+    background-color: #005CE6;
+    background-size: cover;
+    /*background-position: 100% 0%;*/
+    transform: 8s;
+    border-radius: 40px;
+    cursor: pointer;
+    position: relative;
+      background-position: center;
+    background-repeat: no-repeat;
+    color: #ffffff;
+}
+
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: 600;
+    background-color: #00000089;
+    opacity: 0;
+    transition: 0.5s;
+}
+
+.overlay:hover{
+    opacity: 1;
+}
+
+
+/*.img-port:hover{
+  background-position: 100% 100%;
+}
+*/
+
+.portfolio .flex{
+    justify-content: space-around;
+    margin-top: 60px;
+}
+
+
+
+/*ESTILO DO FORMULARIO DE CONTATO*/
+
+.formulario{
+    padding: 80px 4%;
+}
+
+form{
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 40px;
+
+}
+
+form input, textarea{
+    width: 100%;
+    background-color: #2d2d2d;
+    border: none;
+    outline: 0;
+    padding: 20px 15px;
+    border-radius: 15px;
+    color: #ffffff;
+    font-size: 20px;
+}
+
+form textarea{
+    resize: none;
+    max-height: 200px;
+}
+
+form .btn-enviar{
+    margin-top: 20px;
+    text-align: center;
+}
+
+
+form .btn-enviar input{
+    width: 120px;
+    background-color: #005CE6;
+    color: #000000;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .2s;
+
+}
