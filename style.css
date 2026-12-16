@@ -59,7 +59,7 @@ header a {
 
 }
 
-.logo img{
+.logo img, .logo-footer img{
     height: 60px;
     width: auto;
     
@@ -199,7 +199,7 @@ header nav ul li{
 
 .sobre
 {
-    padding: 80px 4%;
+    padding: 100px 4%;
 }
 
 .img-sobre img{
@@ -228,7 +228,7 @@ display: block;
     text-align: justify;
 }
 
-.txt-sobre button{
+.txt-sobre button, .btn-social button{
     color: #000000;
     background-color: #005CE6;
     width: 70px;
@@ -344,5 +344,139 @@ form .btn-enviar input{
     font-weight: 800;
     cursor: pointer;
     transition: .2s;
+
+}
+
+/*ESTILO DO RODAPÉ*/
+
+footer{
+    padding: 40px 4%;
+    box-shadow: 0 0 40px 10px #ffffff2d;
+    
+}
+
+footer .flex{
+    justify-content: space-between;
+}
+
+.line-footer{
+    padding: 20px 0;
+
+}
+
+.borda{
+    border-top: #005CE6 2px solid;
+}
+
+footer p i{
+    color: #005CE6;
+    font-size: 25px;
+}
+
+footer p a{
+    color: #ffffff;
+    font-style:inherit        
+}
+
+
+/*MEDIA - RESPONSIVIDADE*/
+
+
+@media screen and (max-width: 1084px){
+    
+    /* classes gerais*/
+    
+    .flex{
+        flex-direction:column
+    }
+    
+    
+    
+    /* ajustando o cabeçalho*/
+    .menu-desktop, .contato {
+        display: none;
+    }
+
+
+/*topo-do-site*/
+
+     .topo-do-site .flex{
+        flex-direction:column-reverse
+    }
+
+    .topo-do-site{
+    padding: 20px 4%;
+
+}
+
+    .txt-esquerdo h1{
+    font-size: 33px;
+    line-height: 40px;
+}
+
+.img-direito img {
+    width: 110%;
+    object-fit: contain;
+
+}
+
+.topo-do-site .flex{
+    gap: 50px;
+}
+
+
+/*ESPECIALIDADES*/
+
+.especialidades{
+    padding: 40px 8%;
+}
+
+h2.titulo{
+
+    font-size: 34px;
+    line-height: 30px;
+}
+
+/*sobre*/
+
+.sobre{
+    padding: 80px 8%;
+}
+
+.txt-sobre h2{
+    font-size: 34px;
+    line-height: 30px;
+    text-align: center;
+}
+
+.btn-social{
+    text-align: center;
+}
+
+.img-sobre img{
+    width: 100%;
+}
+
+/*PORTFÓLIO*/
+
+.portfolio{
+    padding: 80px 8%;
+
+}
+
+.img-port{
+    width: 100%;
+    max-width: 360px;
+    margin: 0 auto;
+   
+}
+
+.portfolio .flex{
+    gap: 60px;
+}
+
+.footer ,.interface .flex{
+    gap: 30px;
+}
 
 }
