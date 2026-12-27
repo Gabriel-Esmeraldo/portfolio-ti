@@ -1,54 +1,80 @@
-/* ESTILO GERAL */
 
-*{
+/* ========================================
+   ESTILO GERAL
+======================================== */
+
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-body{
-    background-color: #000000;
-    height: 100vh;
+html {
+    scroll-behavior: smooth;
 }
 
-.interface{
+body {
+    background-color: #000000;
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+}
+
+main {
+    padding-top: 110px;
+}
+
+main section[id] {
+    scroll-margin-top: 150px;
+}
+
+h1, h2, h3 {
+    font-family: 'Poppins', sans-serif;
+}
+
+.interface {
     max-width: 1280px;
     margin: 0 auto;
 }
 
-h2.titulo{
+h2.titulo {
     color: #ffffff;
     font-size: 38px;
     text-align: center;
 }
 
-h2.titulo span{
+h2.titulo span {
     color: #005CE6;
-    
 }
-button{
+
+button {
     transition: .2s;
 }
 
-button:hover, form .btn-enviar input:hover {
-
-    box-shadow: 0px 0px 8px #ffffff;
-    transform: scale(1.05 );
-    
+button:hover,
+form .btn-enviar input:hover {
+    box-shadow: 0 0 8px #ffffff;
+    transform: scale(1.05);
 }
 
 
+/* ========================================
+   CABEÇALHO
+======================================== */
 
-/* ESTILO CABEÇALHO */
-
-header{
-    padding: 40px 4%;
+header {
+    padding: 20px 4%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10000;
+    background-color: #000000;
 }
 
 header > .interface {
     display: flex;
-    align-items: center ;
-    justify-content: space-between ;
+    align-items: center;
+    justify-content: space-between;
 }
 
 header a {
@@ -56,122 +82,187 @@ header a {
     text-decoration: none;
     display: inline-block;
     transition: .2s;
-
 }
-
-.logo img, .logo-footer img{
-    height: 60px;
-    width: auto;
-    
-}
-
 
 header a:hover {
     color: #ffffff;
     transform: scale(1.05);
 }
- 
-header nav ul{
+
+.logo img,
+.logo-footer img {
+    height: 60px;
+    width: auto;
+}
+
+header nav ul {
     list-style-type: none;
 }
 
-header nav ul li{
+header nav.menu-desktop ul li {
     display: inline-block;
     padding: 0 40px;
     font-size: 25px;
-} 
+}
 
-.contato button{
+.contato button {
     padding: 10px 40px;
     font-size: 18px;
     font-weight: 700;
-    background-color:#005CE6;
+    background-color: #005CE6;
     border: 0;
     border-radius: 30px;
     cursor: pointer;
 }
 
 
+/* ========================================
+   MENU MOBILE
+======================================== */
 
-
-/* ESTILO TOPO DO SITE */
-
-.topo-do-site{
-    padding: 40px 4%;
-    margin: 60px;
-
+.btn-abrir-menu {
+    display: none;
 }
 
-.flex{
+.btn-abrir-menu i {
+    color: #005CE6;
+    font-size: 40px;
+}
+
+.menu-mobile {
+    background-color: #000000;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 9999;
+    width: 0%;
+    overflow: hidden;
+    transition: .2s;
+}
+
+.menu-mobile.abrir-menu {
+    width: 70%;
+}
+
+.menu-mobile .btn-fechar {
+    padding: 20px 4%;
+}
+
+.menu-mobile .btn-fechar i {
+    color: #005CE6;
+    font-size: 30px;
+}
+
+.menu-mobile nav ul {
+    text-align: right;
+}
+
+.menu-mobile nav ul li a {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 300;
+    padding: 20px 8%;
+    display: block;
+}
+
+.menu-mobile nav ul li a:hover {
+    background-color: #005CE6;
+    color: #000000;
+}
+
+.overlay-menu-mobile {
+    background-color: #070707;
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 8888;
+    display: none;
+}
+
+
+/* ========================================
+   TOPO DO SITE
+======================================== */
+
+.topo-do-site {
+    padding: 40px 4%;
+    margin: 60px;
+}
+
+.flex {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 90px;
 }
 
-.txt-esquerdo {
-    flex: 1;
-}
-
+.txt-esquerdo,
 .img-direito {
     flex: 1;
 }
 
-.txt-esquerdo h1{
+.txt-esquerdo h1 {
     color: #ffffff;
-    font-size: 38px;
+    font-size: 34px;
     line-height: 40px;
 }
 
-.txt-esquerdo h1 span{
+.txt-esquerdo h1 span {
     color: #005CE6;
 }
 
-.txt-esquerdo p{
+.txt-esquerdo p {
     color: #ffffff;
-    margin: 40px 0;
-    font-size: 25px;
+    margin: 30px 0;
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+.img-direito {
+    position: relative;
+    animation: flutuar 2s ease-in-out infinite alternate;
 }
 
 .img-direito img {
     height: 400px;
     width: 100%;
     object-fit: contain;
-    
-    
+    filter: drop-shadow(0 0 8px #005CE6)
+            drop-shadow(0 0 15px #005CE6);
 }
 
-.img-direito{
-    position: relative;
-    animation: flutuar 2s ease-in-out infinite alternate;
-}
 
-/* KEYFRAMES - ANIMAÇÕES DO CSS */
+/* ========================================
+   ANIMAÇÕES
+======================================== */
 
-@keyframes flutuar{
-    0%{
-        top: 0
+@keyframes flutuar {
+    0% {
+        top: 0;
     }
 
-    100%{
-        top: 30px
+    100% {
+        top: 30px;
     }
 }
 
 
-/*SECTION ESPECIALIDADES*/
+/* ========================================
+   ESPECIALIDADES
+======================================== */
 
-.especialidades{
+.especialidades {
     padding: 80px 4%;
 }
 
-
-.especialidades .flex{
+.especialidades .flex {
     gap: 60px;
 }
 
-
-.especialidades-box{
+.especialidades-box {
     color: #ffffff;
     padding: 40px;
     margin-top: 45px;
@@ -179,7 +270,7 @@ header nav ul li{
     transition: .2s;
 }
 
-.especialidades-box:hover{
+.especialidades-box:hover {
     transform: scale(1.05);
     box-shadow: 0 0 8px #ffffff87;
 }
@@ -190,45 +281,48 @@ header nav ul li{
     display: block;
 }
 
-.especialidades-box h3{
+.especialidades-box h3 {
     font-size: 30px;
     margin: 15px 0;
 }
 
-/*ESTILO DO SOBRE*/
 
-.sobre
-{
+/* ========================================
+   SOBRE
+======================================== */
+
+.sobre {
     padding: 100px 4%;
 }
 
-.img-sobre img{
+.img-sobre img {
     height: 500px;
     width: auto;
-border-radius: 30px;
+    border-radius: 30px;
 }
 
-.txt-sobre{
+.txt-sobre {
     color: #ffffff;
 }
 
-.txt-sobre h2{
+.txt-sobre h2 {
     font-size: 40px;
     line-height: 40px;
     margin-bottom: 30px;
 }
 
-.txt-sobre h2 span{
-color: #005CE6;
-display: block;
+.txt-sobre h2 span {
+    color: #005CE6;
+    display: block;
 }
 
-.txt-sobre p{
+.txt-sobre p {
     margin: 20px 0;
     text-align: justify;
 }
 
-.txt-sobre button, .btn-social button{
+.txt-sobre button,
+.btn-social button {
     color: #000000;
     background-color: #005CE6;
     width: 70px;
@@ -239,83 +333,144 @@ display: block;
     cursor: pointer;
     margin: 0 5px;
     transition: .2s;
-
 }
 
-/* ESTILO PORTFOLIO */
 
-.portfolio{
+/* ========================================
+   PORTFÓLIO
+======================================== */
+
+.portfolio {
     padding: 80px 4%;
     box-shadow: 0 0 40px 10px #ffffff2d;
 }
 
-.img-port{
-    width: 360px;
-    height: 460px;
-    background-color: #005CE6;
-    background-size: cover;
-    /*background-position: 100% 0%;*/
-    transform: 8s;
-    border-radius: 40px;
-    cursor: pointer;
-    position: relative;
-      background-position: center;
-    background-repeat: no-repeat;
+.descricao-portfolio {
     color: #ffffff;
+    text-align: center;
+    font-size: 17px;
+    margin-top: 20px;
 }
 
-.overlay{
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    border-radius: 40px;
-    display: flex;
+.portfolio .flex {
     justify-content: center;
-    align-items: center;
-    font-size: 24px;
-    font-weight: 600;
-    background-color: #00000089;
-    opacity: 0;
-    transition: 0.5s;
-}
-
-.overlay:hover{
-    opacity: 1;
-}
-
-
-/*.img-port:hover{
-  background-position: 100% 100%;
-}
-*/
-
-.portfolio .flex{
-    justify-content: space-around;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 35px;
     margin-top: 60px;
 }
 
+.projeto {
+    width: 350px;
+    background-color: #111111;
+    border: 1px solid #252525;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.projeto:hover {
+    transform: translateY(-8px);
+    border-color: #005CE6;
+    box-shadow: 0 0 15px #005CE650;
+}
+
+.img-port {
+    width: 100%;
+    height: 210px;
+    overflow: hidden;
+    background-color: #005CE6;
+}
+
+.img-port img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: .4s;
+}
+
+.projeto:hover .img-port img {
+    transform: scale(1.05);
+}
+
+.info-projeto {
+    padding: 25px;
+    color: #ffffff;
+}
+
+.info-projeto h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.info-projeto p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #bdbdbd;
+    min-height: 96px;
+}
+
+.tecnologias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.tecnologias span {
+    color: #ffffff;
+    background-color: #005CE6;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.botoes-projeto {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.botoes-projeto a {
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #005CE6;
+    padding: 11px 8px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: .2s;
+}
+
+.botoes-projeto a:hover {
+    background-color: #0048b8;
+    transform: translateY(-3px);
+}
 
 
-/*ESTILO DO FORMULARIO DE CONTATO*/
+/* ========================================
+   FORMULÁRIO DE CONTATO
+======================================== */
 
-.formulario{
+.formulario {
     padding: 80px 4%;
 }
 
-form{
+form {
     max-width: 500px;
-    margin: 0 auto;
+    margin: 40px auto 0;
     display: flex;
     justify-content: center;
     flex-direction: column;
     gap: 10px;
-    margin-top: 40px;
-
 }
 
-form input, textarea{
+form input,
+textarea {
     width: 100%;
     background-color: #2d2d2d;
     border: none;
@@ -326,157 +481,159 @@ form input, textarea{
     font-size: 20px;
 }
 
-form textarea{
+form textarea {
     resize: none;
+    min-height: 150px;
     max-height: 200px;
 }
 
-form .btn-enviar{
+form .btn-enviar {
     margin-top: 20px;
     text-align: center;
 }
 
-
-form .btn-enviar input{
+form .btn-enviar input {
     width: 120px;
     background-color: #005CE6;
     color: #000000;
     font-weight: 800;
     cursor: pointer;
     transition: .2s;
-
 }
 
-/*ESTILO DO RODAPÉ*/
 
-footer{
+/* ========================================
+   RODAPÉ
+======================================== */
+
+footer {
     padding: 40px 4%;
     box-shadow: 0 0 40px 10px #ffffff2d;
-    
 }
 
-footer .flex{
+footer .flex {
     justify-content: space-between;
 }
 
-.line-footer{
+.line-footer {
     padding: 20px 0;
-
 }
 
-.borda{
+.borda {
     border-top: #005CE6 2px solid;
 }
 
-footer p i{
+footer p i {
     color: #005CE6;
     font-size: 25px;
 }
 
-footer p a{
+footer p a {
     color: #ffffff;
-    font-style:inherit        
+    font-style: inherit;
 }
 
 
-/*MEDIA - RESPONSIVIDADE*/
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
 
+@media screen and (max-width: 1084px) {
 
-@media screen and (max-width: 1084px){
-    
-    /* classes gerais*/
-    
-    .flex{
-        flex-direction:column
+    /* CONFIGURAÇÕES GERAIS */
+
+    .flex {
+        flex-direction: column;
     }
-    
-    
-    
-    /* ajustando o cabeçalho*/
-    .menu-desktop, .contato {
+
+
+    /* CABEÇALHO */
+
+    .menu-desktop,
+    header .contato {
         display: none;
     }
 
-
-/*topo-do-site*/
-
-     .topo-do-site .flex{
-        flex-direction:column-reverse
+    .btn-abrir-menu {
+        display: block;
     }
 
-    .topo-do-site{
-    padding: 20px 4%;
 
-}
+    /* TOPO DO SITE */
 
-    .txt-esquerdo h1{
-    font-size: 33px;
-    line-height: 40px;
-}
+    .topo-do-site .flex {
+        flex-direction: column-reverse;
+        gap: 50px;
+    }
 
-.img-direito img {
-    width: 110%;
-    object-fit: contain;
+    .topo-do-site {
+        padding: 20px 4%;
+    }
 
-}
+    .txt-esquerdo h1 {
+        font-size: 33px;
+        line-height: 40px;
+    }
 
-.topo-do-site .flex{
-    gap: 50px;
-}
+    .img-direito img {
+        width: 110%;
+        object-fit: contain;
+    }
 
 
-/*ESPECIALIDADES*/
+    /* ESPECIALIDADES */
 
-.especialidades{
-    padding: 40px 8%;
-}
+    .especialidades {
+        padding: 40px 8%;
+    }
 
-h2.titulo{
+    h2.titulo {
+        font-size: 34px;
+        line-height: 30px;
+    }
 
-    font-size: 34px;
-    line-height: 30px;
-}
 
-/*sobre*/
+    /* SOBRE */
 
-.sobre{
-    padding: 80px 8%;
-}
+    .sobre {
+        padding: 80px 8%;
+    }
 
-.txt-sobre h2{
-    font-size: 34px;
-    line-height: 30px;
-    text-align: center;
-}
+    .txt-sobre h2 {
+        font-size: 34px;
+        line-height: 30px;
+        text-align: center;
+    }
 
-.btn-social{
-    text-align: center;
-}
+    .btn-social {
+        text-align: center;
+    }
 
-.img-sobre img{
-    width: 100%;
-}
+    .img-sobre img {
+        width: 100%;
+    }
 
-/*PORTFÓLIO*/
 
-.portfolio{
-    padding: 80px 8%;
+    /* PORTFÓLIO */
 
-}
+    .portfolio {
+        padding: 80px 8%;
+    }
 
-.img-port{
-    width: 100%;
-    max-width: 360px;
-    margin: 0 auto;
-   
-}
+    .portfolio .flex {
+        gap: 30px;
+    }
 
-.portfolio .flex{
-    gap: 60px;
-}
+    .projeto {
+        width: 100%;
+        max-width: 400px;
+    }
 
-.footer ,.interface .flex{
-    gap: 30px;
-}
+
+    /* RODAPÉ */
+
+    .interface .flex {
+        gap: 30px;
+    }
 
 }

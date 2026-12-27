@@ -1,175 +1,458 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gabriel Esmeraldo | Portfólio</title>
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
     <!-- BOOTSTRAP ICONS -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    <!--BOOTSTRAP ICONS-->
- 
+
+    <!-- FONTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
-    <title>Document</title>
+
+    <!-- JAVASCRIPT -->
+    <script src="menu.js" defer></script>
+
 </head>
+
 <body>
+
+    <!-- CABEÇALHO -->
+
     <header>
         <div class="interface">
+
             <div class="logo">
-                <a href="#">
-                    <img src="/images/logo.png" alt="">
+                <a href="#inicio">
+                    <img src="images/logo.png" alt="Logo Gabriel Esmeraldo">
                 </a>
-            </div><!--logo-->
+            </div>
 
             <nav class="menu-desktop">
                 <ul>
-                    <li><a href="#">inicio</a></li>
-                    <li><a href="#">Especialidades</a></li>
-                    <li><a href="#">Sobre</a></li>
-                    <li><a href="#">Projetos</a></li>
-                    
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#especialidades">Especialidades</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
                 </ul>
             </nav>
 
             <div class="contato">
-                <a href="#">
-                    <button>contato</button>
+                <a href="https://wa.me/5511958701044" target="_blank" rel="noopener noreferrer">
+                    <button><i class="bi bi-whatsapp"></i> CONTATO</button>
                 </a>
             </div>
-        </div><!--interface-->
+
+            <div class="btn-abrir-menu" id="btn-menu">
+                <i class="bi bi-list"></i>
+            </div>
+
+            <!-- MENU MOBILE -->
+
+            <div class="menu-mobile" id="menu-mobile">
+
+                <div class="btn-fechar">
+                    <i class="bi bi-x-lg"></i>
+                </div>
+
+                <nav>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#especialidades">Especialidades</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#projetos">Projetos</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </nav>
+
+            </div>
+
+            <div class="overlay-menu-mobile"></div>
+
+        </div>
     </header>
 
+
     <main>
-        <section class="topo-do-site">
+
+        <!-- APRESENTAÇÃO -->
+
+        <section class="topo-do-site" id="inicio">
             <div class="interface">
+
                 <div class="flex">
+
                     <div class="txt-esquerdo">
-                        <h1>PORTFÓLIO PESSOAL - GABRIEL S. ESMERALDO<span>.</span></h1>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nisi quod expedita rem, amet est autem modi fuga cumque quibusdam tempora ullam, commodi ad voluptatum illo unde dolorem totam veritatis saepe?</p>
+
+                        <h1>
+                            PORTFÓLIO PESSOAL - GABRIEL S. ESMERALDO<span>.</span>
+                        </h1>
+
+                        <p>
+                            Acredito que a tecnologia vai muito além de escrever códigos: ela está na capacidade de transformar ideias em soluções e encontrar novas possibilidades.
+
+                            <br><br>
+
+                            É movido por essa curiosidade que venho construindo minha trajetória na área de TI, buscando aprender, experimentar e conhecer diferentes áreas e tecnologias.
+
+                            <br><br>
+
+                            Meu objetivo é evoluir constantemente, ampliar meus conhecimentos e transformar cada novo desafio em uma oportunidade de aprendizado e crescimento.
+                        </p>
+
                         <div class="contato">
-                            <a href="#">
-                                <button>Entre em contato</button>
+                            <a href="#projetos">
+                                <button>Conheça meus projetos</button>
                             </a>
                         </div>
-                        
-                    </div><!--txt-esquerdo-->
+
+                    </div>
 
                     <div class="img-direito">
-                        <img src="/images/fotoPessoal.jpeg" alt="foto pessoal">
-                    </div><!--img-direito-->
-                    
-                </div> <!--flex-->
-                
-            </div><!--interface-->
-        </section><!--topo-do-site-->
+                        <img src="images/foto-hexagono.png" alt="Foto de Gabriel Esmeraldo">
+                    </div>
 
-        <section class="especialidades">
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ESPECIALIDADES -->
+
+        <section class="especialidades" id="especialidades">
             <div class="interface">
-                <h2 class="titulo">MINHAS <span>ESPECIALIDADES</span></h2>
+
+                <h2 class="titulo">
+                    MINHAS <span>ESPECIALIDADES</span>
+                </h2>
+
                 <div class="flex">
 
                     <div class="especialidades-box">
-                        <i class="bi bi-file-code"></i>
-                        <h3>WebSite</h3>
-                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Adipisci suscipit sint aliquam laboriosam quae necessitatibus maiores nostrum, facere accusantium nobis beatae debitis eaque maxime odio amet dignissimos est dolores pariatur?</p>
+                        <i class="bi bi-code-slash"></i>
+
+                        <h3>Desenvolvimento Web</h3>
+
+                        <p>
+                            Tenho desenvolvido conhecimentos na criação de páginas e interfaces web utilizando HTML e CSS. Atualmente, estou explorando conceitos de responsividade, estilização e interatividade.
+                        </p>
                     </div>
 
                     <div class="especialidades-box">
-                        <i class="bi bi-cart"></i>
-                        <h3>WebSite</h3>
-                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Adipisci suscipit sint aliquam laboriosam quae necessitatibus maiores nostrum, facere accusantium nobis beatae debitis eaque maxime odio amet dignissimos est dolores pariatur?</p>
+                        <i class="bi bi-terminal"></i>
+
+                        <h3>Lógica e Programação</h3>
+
+                        <p>
+                            Venho desenvolvendo minha base em programação por meio de Java, estudando variáveis, estruturas condicionais, laços de repetição, funções e vetores.
+                        </p>
                     </div>
 
                     <div class="especialidades-box">
-                        <i class="bi bi-file-code"></i>
-                        <h3>WebSite</h3>
-                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Adipisci suscipit sint aliquam laboriosam quae necessitatibus maiores nostrum, facere accusantium nobis beatae debitis eaque maxime odio amet dignissimos est dolores pariatur?</p>
+                        <i class="bi bi-database"></i>
+
+                        <h3>Banco de Dados</h3>
+
+                        <p>
+                            Tenho conhecimentos iniciais em SQL e bancos de dados relacionais, explorando consultas, organização e manipulação de informações.
+                        </p>
                     </div>
 
-                </div><!--flex-->
-            </div><!--interface-->
-        </section><!--especialidades-->
+                </div>
 
-        <section class="sobre">
+            </div>
+        </section>
+
+
+        <!-- SOBRE -->
+
+        <section class="sobre" id="sobre">
             <div class="interface">
+
                 <div class="flex">
 
                     <div class="img-sobre">
-                        <img src="/images/fotoPessoal.jpeg " alt="foto pessoal gabriel silva esmeraldo">
-                    </div><!--img-sobre-->
+                        <img src="images/fotoPessoal.jpeg" alt="Gabriel Silva Esmeraldo">
+                    </div>
 
                     <div class="txt-sobre">
-                        <h2>MUITO PRAZER,<span>SOU O GABRIEL ESMERALDO</span></h2>
-                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sequi animi dolor, quod repellat placeat fugiat vitae perspiciatis architecto nihil veritatis aspernatur voluptatum neque porro sapiente numquam similique minus error exercitationem?</p>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero tenetur mollitia esse officiis aut, blanditiis autem nulla ullam sint eos illum cum repudiandae. Architecto quae molestiae, consectetur accusamus explicabo dolor.</p>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero tenetur mollitia esse officiis aut, blanditiis autem nulla ullam sint eos illum cum repudiandae. Architecto quae molestiae, consectetur accusamus explicabo dolor.</p>
+
+                        <h2>
+                            MUITO PRAZER,
+                            <span>SOU O GABRIEL ESMERALDO</span>
+                        </h2>
+
+                        <p>
+                            Sou estudante de Análise e Desenvolvimento de Sistemas e estou construindo minha trajetória na área de Tecnologia da Informação.
+                        </p>
+
+                        <p>
+                            Durante minha formação, venho ampliando meus conhecimentos e tendo contato com diferentes conceitos, tecnologias e soluções que fazem parte do universo da TI.
+                        </p>
+
+                        <p>
+                            Tenho interesse em entender como a tecnologia funciona, conhecer suas diferentes aplicações e acompanhar as possibilidades que surgem com sua constante evolução.
+                        </p>
+
                         <div class="btn-social">
-                            <a href="#"><button><i class="bi bi-instagram"></i></button></a>
-                            <a href="#"><button><i class="bi bi-github"></i></button></a>
-                            <a href="#"><button><i class="bi bi-linkedin"></i></button></a>
+
+                            <a href="mailto:esmeraldogabriel22@gmail.com">
+                                <button><i class="bi bi-envelope-fill"></i></button>
+                            </a>
+
+                            <a href="https://github.com/Gabriel-Esmeraldo" target="_blank" rel="noopener noreferrer">
+                                <button><i class="bi bi-github"></i></button>
+                            </a>
+
+                            <a href="https://www.linkedin.com/in/gabriel-silva-esmeraldo-aba587227" target="_blank" rel="noopener noreferrer">
+                                <button><i class="bi bi-linkedin"></i></button>
+                            </a>
+
                         </div>
-                    </div><!--txt-sobre-->
 
-                    
+                    </div>
+
                 </div>
-            </div><!--interface-->
-        </section><!--sobre-->
 
-        <section class="portfolio">
+            </div>
+        </section>
+
+
+        <!-- PROJETOS -->
+
+        <section class="portfolio" id="projetos">
             <div class="interface">
+
                 <h2 class="titulo">
-                    MEU <span>PORTFÓLIO</span>
+                    MEUS <span>PROJETOS</span>
                 </h2>
+
+                <p class="descricao-portfolio">
+                    Conheça alguns projetos desenvolvidos durante minha jornada na tecnologia.
+                </p>
+
                 <div class="flex">
-                    <div class="img-port" style="background-image: url(images/capa3.jpg);">
-                        <div class="overlay">projeto 1</div>
+
+                    <!-- PROJETO 1 -->
+
+                    <div class="projeto">
+
+                        <div class="img-port">
+                            <img src="images/capa3.jpg" alt="Página de Login">
+                        </div>
+
+                        <div class="info-projeto">
+
+                            <h3>Página de Login</h3>
+
+                            <p>
+                                Interface de autenticação desenvolvida para praticar a criação de páginas web e interatividade.
+                            </p>
+
+                            <div class="tecnologias">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                            <div class="botoes-projeto">
+
+                                <a href="#" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-box-arrow-up-right"></i>
+                                    Ver projeto
+                                </a>
+
+                                <a href="#" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-github"></i>
+                                    GitHub
+                                </a>
+
+                            </div>
+
+                        </div>
+
                     </div>
-                    <div class="img-port" style="background-image: url(images/capa.png);">
-                         <div class="overlay">projeto 2</div>
+
+
+                    <!-- PROJETO 2 -->
+
+                    <div class="projeto">
+
+                        <div class="img-port">
+                            <img src="images/capa.png" alt="Imagem do segundo projeto">
+                        </div>
+
+                        <div class="info-projeto">
+
+                            <h3>Projeto 02</h3>
+
+                            <p>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Projeto em desenvolvimento.
+                            </p>
+
+                            <div class="tecnologias">
+                                <span>Em breve</span>
+                            </div>
+
+                            <div class="botoes-projeto">
+
+                                <a href="#" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-box-arrow-up-right"></i>
+                                    Ver projeto
+                                </a>
+
+                                <a href="#" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-github"></i>
+                                    GitHub
+                                </a>
+
+                            </div>
+
+                        </div>
+
                     </div>
-                    <div class="img-port" style="background-image: url(images/capa.png);">
-                         <div class="overlay">projeto 3</div>
+
+
+                    <!-- PROJETO 3 -->
+
+                    <div class="projeto">
+
+                        <div class="img-port">
+                            <img src="images/capa.png" alt="Imagem do terceiro projeto">
+                        </div>
+
+                        <div class="info-projeto">
+
+                            <h3>Projeto 03</h3>
+
+                            <p>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Projeto em desenvolvimento.
+                            </p>
+
+                            <div class="tecnologias">
+                                <span>Em breve</span>
+                            </div>
+
+                            <div class="botoes-projeto">
+
+                                <a href="#" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-box-arrow-up-right"></i>
+                                    Ver projeto
+                                </a>
+
+                                <a href="#" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-github"></i>
+                                    GitHub
+                                </a>
+
+                            </div>
+
+                        </div>
+
                     </div>
-                   
+
                 </div>
-            </div><!--interface-->
-        </section><!--portfolio-->
 
-        <section class="formulario">
+            </div>
+        </section>
+
+
+        <!-- CONTATO -->
+
+        <section class="formulario" id="contato">
             <div class="interface">
-                <h2 class="titulo">FALA <span>COMIGO</span></h2>
 
-                <form action="">
-                    <input type="text" name="" id="" placeholder="Seu nome:" required>
-                    <input type="text" name="" id="" placeholder="Seu email:" required>
-                    <input type="text" name="" id="" placeholder="Seu celular:">
-                    <textarea name="" id="" placeholder="Sua mensagem" required></textarea>
-                    <div class="btn-enviar"><input type="submit" value="ENVIAR"></div>
+                <h2 class="titulo">
+                    FALA <span>COMIGO</span>
+                </h2>
+
+                <form action="https://formsubmit.co/esmeraldogabriel22@gmail.com" method="POST">
+
+                    <input type="text" name="nome" placeholder="Seu nome:" required>
+
+                    <input type="email" name="email" placeholder="Seu email:" required>
+
+                    <input type="text" name="celular" placeholder="Seu celular:">
+
+                    <textarea name="mensagem" placeholder="Sua mensagem:" required></textarea>
+
+                    <div class="btn-enviar">
+                        <input type="submit" value="ENVIAR">
+                    </div>
+
                 </form>
-            </div><!--interface -->
-        </section><!--formulario-->
+
+            </div>
+        </section>
 
     </main>
 
+
+    <!-- RODAPÉ -->
+
     <footer>
         <div class="interface">
-         <div class="flex">
-            <div class="line-footer">
-                <div class="logo-footer">
-                    <img src="images/logo.png" alt="logo do portfolio">
+
+            <div class="flex">
+
+                <div class="line-footer">
+
+                    <div class="logo-footer">
+                        <img src="images/logo.png" alt="Logo Gabriel Esmeraldo">
+                    </div>
+
                 </div>
-            </div><!--line-footer-->
-            <div class="line-footer">
-                  <div class="btn-social">
-                            <a href="#"><button><i class="bi bi-instagram"></i></button></a>
-                            <a href="#"><button><i class="bi bi-github"></i></button></a>
-                            <a href="#"><button><i class="bi bi-linkedin"></i></button></a>
-                        </div>
-            </div><!--line-footer-->
-               
+
+                <div class="line-footer">
+
+                    <div class="btn-social">
+
+                        <a href="mailto:esmeraldogabriel22@gmail.com">
+                            <button><i class="bi bi-envelope-fill"></i></button>
+                        </a>
+
+                        <a href="https://github.com/Gabriel-Esmeraldo" target="_blank" rel="noopener noreferrer">
+                            <button><i class="bi bi-github"></i></button>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/gabriel-silva-esmeraldo-aba587227" target="_blank" rel="noopener noreferrer">
+                            <button><i class="bi bi-linkedin"></i></button>
+                        </a>
+
+                    </div>
+
+                </div>
+
             </div>
-                <div class="line-footer borda">
-                    <p><i class="bi bi-envelope"></i> <a href="mailto:@esmeraldogabriel22@gmail.com">@esmeraldogabriel22@gmail.com </a></p>
-                </div>
-        </div><!--interface-->
+
+            <div class="line-footer borda">
+
+                <p>
+                    <i class="bi bi-envelope"></i>
+                    <a href="mailto:esmeraldogabriel22@gmail.com">
+                        esmeraldogabriel22@gmail.com
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
     </footer>
-</body> 
+
+</body>
 </html>
+```
